@@ -1,0 +1,22 @@
+.bottom-nav {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 0.75rem;
+  z-index: 100;
+  user-select: none;
+}
+
+.bottom-nav .prev {
+  color: #666;
+  cursor: pointer;
+}
+
+.bottom-nav .next {
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
