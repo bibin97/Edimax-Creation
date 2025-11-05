@@ -50,8 +50,8 @@ export default function Contact() {
           <h2 className="text-5xl md:text-7xl font-extrabold mb-6">
             <span className="text-reveal-3d block">Still Doubting?</span>
           </h2>
-          <p className="text-purple-500 font-bold text-2xl mb-4">GET IN TOUCH WITH US!</p>
-          <p className="text-gray-400 text-xl max-w-3xl mx-auto">
+          <p className="text-red-500 font-bold text-2xl mb-4">GET IN TOUCH WITH US!</p>
+          <p className="text-white text-xl max-w-3xl mx-auto">
             Ready to transform your brand? Let's start the conversation and create something amazing together.
           </p>
         </div>
@@ -64,9 +64,9 @@ export default function Contact() {
             <div className="info-card bg-white/5 p-8 rounded-2xl border border-white/10 hover-lift-3d hover-glow-3d transform-gpu transition-all duration-700 relative overflow-hidden">
               <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 to-pink-500/10 opacity-0 transition-opacity duration-500 hover:opacity-100"></div>
               <div className="relative z-10">
-                <div className="info-icon text-4xl text-purple-500 mb-4 hover-flip-3d">📍</div>
+                <div className="info-icon text-4xl text-red-500 mb-4 hover-flip-3d">📍</div>
                 <h4 className="text-2xl font-bold mb-2 text-reveal-3d">Location</h4>
-                <p className="text-gray-300 text-lg">Navi Mumbai, Maharashtra</p>
+                <p className="text-whitetext-lg">Navi Mumbai, Maharashtra</p>
                 <div className="mt-4">
                   <span className="px-3 py-1 bg-purple-500/20 text-purple-300 rounded-full text-sm">Available Worldwide</span>
                 </div>
@@ -82,7 +82,7 @@ export default function Contact() {
                 <h4 className="text-2xl font-bold mb-2 text-reveal-3d">Phone</h4>
                 <p className="text-gray-300 text-lg">+91 75062 26350</p>
                 <div className="mt-4">
-                  <span className="px-3 py-1 bg-green-500/20 text-green-300 rounded-full text-sm">Available 24/7</span>
+                  <span className="px-3 py-1 bg-green-500/20 text-green-300 rounded-full text-sm">Available 12 am to 6:30 pm</span>
                 </div>
               </div>
             </div>
@@ -137,7 +137,7 @@ export default function Contact() {
                 </div>
 
                 <div className="form-group">
-                  <label htmlFor="email" className="block text-gray-300 font-medium mb-2 text-reveal-3d">
+                  <label htmlFor="email" className="block text-white font-medium mb-2 text-reveal-3d">
                     Email *
                   </label>
                   <input
@@ -158,7 +158,7 @@ export default function Contact() {
               </div>
 
               <div className="mb-6">
-                <label htmlFor="phone" className="block text-gray-300 font-medium mb-2 text-reveal-3d">
+                <label htmlFor="phone" className="block text-white font-medium mb-2 text-reveal-3d">
                   Phone *
                 </label>
                 <input
@@ -171,14 +171,14 @@ export default function Contact() {
                   onBlur={handleBlur}
                   placeholder="+91 XXXXX XXXXX"
                   required
-                  className={`w-full p-4 bg-black/50 border border-white/10 rounded-xl text-white focus:outline-none transition-all duration-300 hover-morph-3d ${
+                  className={`w-full p-4 bg-black/50 border border-white rounded-xl text-white focus:outline-none transition-all duration-300 hover-morph-3d ${
                     focusedField === 'phone' ? 'border-purple-500 bg-black/70 shadow-lg' : ''
                   }`}
                 />
               </div>
 
               <div className="mb-6">
-                <label htmlFor="service" className="block text-gray-300 font-medium mb-2 text-reveal-3d">
+                <label htmlFor="service" className="block text-white font-medium mb-2 text-reveal-3d">
                   Service Interested In *
                 </label>
                 <select
@@ -204,7 +204,7 @@ export default function Contact() {
               </div>
 
               <div className="mb-8">
-                <label htmlFor="message" className="block text-gray-300 font-medium mb-2 text-reveal-3d">
+                <label htmlFor="message" className="block text-white font-medium mb-2 text-reveal-3d">
                   Message
                 </label>
                 <textarea
@@ -215,7 +215,7 @@ export default function Contact() {
                   onFocus={() => handleFocus('message')}
                   onBlur={handleBlur}
                   placeholder="Tell us about your project..."
-                  className={`w-full p-4 bg-black/50 border border-white/10 rounded-xl text-white focus:outline-none transition-all duration-300 hover-morph-3d min-h-[120px] ${
+                  className={`w-full p-4 bg-black/50 border border-white rounded-xl text-white focus:outline-none transition-all duration-300 hover-morph-3d min-h-[120px] ${
                     focusedField === 'message' ? 'border-purple-500 bg-black/70 shadow-lg' : ''
                   }`}
                 />
@@ -224,7 +224,7 @@ export default function Contact() {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className={`w-full py-4 px-8 bg-gradient-to-r from-purple-500 to-pink-600 text-white font-bold rounded-xl shadow-lg interactive-button hover-lift-3d transition-all duration-300 ${
+                className={`w-full py-4 px-8 bg-white text-black font-bold rounded-xl shadow-lg interactive-button hover-lift-3d transition-all duration-300 ${
                   isSubmitting ? 'opacity-50 cursor-not-allowed' : ''
                 }`}
               >

@@ -7,7 +7,7 @@ const servicesData = [
     title: "Social Media Management",
     description:
       "Build an active, engaging, and premium online presence with tailored strategies, creative content, and community building.",
-    color: "from-purple-500 to-pink-500",
+    color: "from-gray-900 to black",
     features: ["Strategy Development", "Content Planning", "Community Management"]
   },
   {
@@ -15,7 +15,7 @@ const servicesData = [
     title: "Content Creation",
     description:
       "High-quality visuals, engaging reels, and storytelling content that captures your brand's identity.",
-    color: "from-pink-500 to-red-500",
+    color: "from-gray-900 to black",
     features: ["Visual Design", "Video Production", "Brand Storytelling"]
   },
   {
@@ -23,7 +23,7 @@ const servicesData = [
     title: "Brand Strategy & Design",
     description:
       "From logos to campaigns, we design a digital identity that reflects your lifestyle-driven brand.",
-    color: "from-blue-500 to-purple-500",
+    color: "from-gray-900 to black",
     features: ["Logo Design", "Brand Identity", "Campaign Strategy"]
   },
   {
@@ -31,7 +31,7 @@ const servicesData = [
     title: "Google My Business (GMB) Management",
     description:
       "Make your business visible where it matters most—on Google. We optimize and manage your GMB profile with regular updates, posts, reviews, and local visibility strategies.",
-    color: "from-green-500 to-blue-500",
+    color: "from-gray-900 to black",
     features: ["Local SEO", "Review Management", "Local Visibility"]
   },
   {
@@ -39,7 +39,7 @@ const servicesData = [
     title: "Production",
     description:
       "High-quality photoshoots and video production that give your brand the premium edge it deserves.",
-    color: "from-yellow-500 to-orange-500",
+    color: "from-gray-900 to black",
     features: ["Photography", "Video Production", "Post-Production"]
   },
   {
@@ -47,7 +47,7 @@ const servicesData = [
     title: "Online Reputation Management (ORM)",
     description:
       "Monitor, manage, and enhance your online presence by handling reviews, customer feedback, and public perception.",
-    color: "from-indigo-500 to-purple-500",
+    color: "from-gray-900 to black",
     features: ["Reputation Monitoring", "Crisis Management", "Brand Protection"]
   },
 ];
@@ -63,7 +63,7 @@ export default function Services() {
           <h2 className="text-5xl md:text-7xl font-extrabold mb-6">
             <span className="text-reveal-3d block">Our Services</span>
           </h2>
-          <p className="text-gray-400 text-xl max-w-3xl mx-auto">
+          <p className="text-white text-xl max-w-3xl mx-auto">
             Comprehensive digital marketing solutions designed to elevate your brand and drive real results.
           </p>
         </div>
@@ -78,7 +78,7 @@ export default function Services() {
             delay={400 + (index * 200)}
           >
             <div
-              className={`service-card bg-white/5 p-8 rounded-2xl border border-white/10 
+              className={`service-card bg-black p-8 rounded-2xl border border-white 
                 hover-lift-3d hover-glow-3d hover-morph-3d
                 transform-gpu transition-all duration-700 relative overflow-hidden
                 ${hoveredService === index ? "active" : ""}`}
@@ -99,7 +99,7 @@ export default function Services() {
                 </div>
                 
                 <h3 className="text-2xl font-bold mb-4 text-reveal-3d">{service.title}</h3>
-                <p className="text-gray-300 leading-relaxed mb-6">{service.description}</p>
+                <p className="text-white leading-relaxed mb-6">{service.description}</p>
                 
                 {/* Features List */}
                 <div className="space-y-2">
@@ -110,14 +110,14 @@ export default function Services() {
                       style={{ animationDelay: `${featureIndex * 100}ms` }}
                     >
                       <div className="w-2 h-2 bg-purple-400 rounded-full"></div>
-                      <span className="text-sm text-gray-400">{feature}</span>
+                      <span className="text-sm text-white">{feature}</span>
                     </div>
                   ))}
                 </div>
                 
                 {/* Call to Action */}
                 <div className="mt-6">
-                  <button className="px-6 py-2 bg-gradient-to-r from-purple-500 to-pink-600 text-white font-semibold rounded-full text-sm interactive-button hover-lift-3d">
+                  <button className="px-6 py-2 bg-ehite-600 text-black font-semibold rounded-full text-sm interactive-button hover-lift-3d">
                     Learn More
                   </button>
                 </div>
@@ -134,12 +134,12 @@ export default function Services() {
       {/* Bottom CTA Section */}
       <ScrollAnimation animationClass="fade-in-3d" delay={1800}>
         <div className="text-center mt-20">
-          <div className="bg-gradient-to-r from-purple-500/20 to-pink-500/20 p-12 rounded-3xl border border-purple-500/30 hover-morph-3d hover-glow-3d">
+          <div className="bg-black p-12 rounded-3xl border border-white hover-morph-3d hover-glow-3d">
             <h3 className="text-3xl font-bold mb-4 text-reveal-3d">Ready to Transform Your Brand?</h3>
-            <p className="text-gray-300 text-lg mb-8 max-w-2xl mx-auto">
+            <p className="text-white text-lg mb-8 max-w-2xl mx-auto">
               Let's discuss how our comprehensive services can elevate your business to new heights.
             </p>
-            <button className="px-8 py-4 bg-gradient-to-r from-purple-500 to-pink-600 text-white font-bold rounded-full text-lg interactive-button hover-lift-3d">
+            <button className="px-8 py-4 bg-white text-black hover:text-white hover:bg-red-500 font-bold rounded-full text-lg interactive-button hover-lift-3d">
               Get Started Today
             </button>
           </div>
