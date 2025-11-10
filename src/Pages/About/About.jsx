@@ -18,8 +18,8 @@ export default function About() {
         </h2>
       </ScrollAnimation>
 
-      {/* About Cards */}
-      <div className="about-content grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+      {/* About Cards (aligned + equal height) */}
+      <div className="about-content grid grid-cols-1 md:grid-cols-2 gap-8 mb-12 items-stretch">
         {/* --- CARD 1 --- */}
         <ScrollAnimation animationClass="slide-left-3d" delay={400}>
           <div
@@ -29,6 +29,7 @@ export default function About() {
               transition-all duration-700 transform-gpu relative overflow-hidden
               ${activeCard === 0 ? "border-white shadow-[0_0_25px_3px_rgba(255,255,255,0.7)]" : "border-white/50"}
               ${hoveredCard === 0 ? "scale-[1.02]" : ""}
+              h-full flex flex-col justify-between
             `}
             onMouseEnter={() => handleMouseEnter(0)}
             onMouseLeave={handleMouseLeave}
@@ -61,6 +62,7 @@ export default function About() {
               transition-all duration-700 transform-gpu relative overflow-hidden
               ${activeCard === 1 ? "border-white shadow-[0_0_25px_3px_rgba(255,255,255,0.7)]" : "border-white"}
               ${hoveredCard === 1 ? "scale-[1.02]" : ""}
+              h-full flex flex-col justify-between
             `}
             onMouseEnter={() => handleMouseEnter(1)}
             onMouseLeave={handleMouseLeave}
@@ -85,13 +87,14 @@ export default function About() {
         </ScrollAnimation>
       </div>
 
-      {/* Vision Box */}
+      {/* Vision Box - centered and aligned */}
       <ScrollAnimation animationClass="scale-3d" delay={800}>
         <div
           className="vision-box bg-black p-12 rounded-3xl border border-white
             hover:border-white hover:shadow-[0_0_25px_3px_rgba(255,255,255,0.5)]
             hover-lift-3d hover-glow-3d
-            transform-gpu transition-all duration-700 relative overflow-hidden"
+            transform-gpu transition-all duration-700 relative overflow-hidden
+            w-full max-w-6xl mx-auto"
           style={{ transformStyle: "preserve-3d" }}
         >
           <div className="absolute inset-0 opacity-10">
@@ -100,18 +103,18 @@ export default function About() {
             <div className="absolute bottom-8 left-8 w-6 h-6 border border-black rounded-full animate-pulse" style={{ animationDelay: "2s" }}></div>
           </div>
 
-          <div className="relative z-10">
+          <div className="relative z-10 text-center">
             <h3 className="text-4xl font-bold mb-6 text-reveal-3d border-white">Our Vision</h3>
-            <p className="text-white leading-relaxed text-xl">
+            <p className="text-white leading-relaxed text-xl mb-8">
               To be the partner businesses trust when they want their brand to grow,
               engage, and stand out in the digital space.
             </p>
 
-            <div className="mt-8">
-              <button className="px-8 py-3 bg-white text-black font-semibold rounded-full interactive-button hover-lift-3d">
-                Join Our Journey
-              </button>
-            </div>
+            {/* Sliding Button Effect */}
+            <button className="relative px-8 py-3 bg-white text-black font-semibold rounded-full overflow-hidden group">
+              <span className="absolute inset-0 bg-gradient-to-r from-transparent via-white/60 to-transparent translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700 ease-in-out"></span>
+              <span className="relative z-10">Join Our Journey</span>
+            </button>
           </div>
         </div>
       </ScrollAnimation>
