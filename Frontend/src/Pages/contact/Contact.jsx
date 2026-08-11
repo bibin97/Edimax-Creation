@@ -1,6 +1,5 @@
 import React, { useState } from "react";
 import ScrollAnimation from "../../Components/ScrollAnimation/ScrollAnimation";
-
 export default function Contact() {
   const [formData, setFormData] = useState({
     name: "",

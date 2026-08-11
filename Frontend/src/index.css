@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-dark: #0f0f0f;
+  --color-secondary-dark: #1a1a1a;
+  --color-accent-red: #ff0000;
+  --color-accent-white: #ffffff;
+  
+  --font-inter: "Inter", sans-serif;
+  --font-poppins: "Poppins", sans-serif;
+}
+
+@layer base {
+  :root {
+    --background: #0f0f0f;
+    --foreground: #ffffff;
+  }
+
+  body {
+    @apply text-white font-inter selection:bg-accent-red selection:text-white;
+    background-color: var(--color-primary-dark);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+}
+
+@layer utilities {
+  .text-hollow {
+    color: transparent;
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.3);
+  }
+  
+  .text-hollow-hover:hover {
+    color: white;
+    -webkit-text-stroke: 0px transparent;
+    transition: all 0.3s ease;
+  }
+
+  /* Custom Red Square Bullet for Lists */
+  .red-square-bullet {
+    position: relative;
+    padding-left: 1.5rem;
+  }
+  .red-square-bullet::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 6px;
+    height: 6px;
+    background-color: var(--color-accent-red);
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: var(--color-primary-dark);
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-white/10 hover:bg-white/20 transition-colors;
+}
+
+/* Input Styles for Contact Form */
+.input-minimal {
+  @apply w-full bg-transparent border-b border-white/20 px-0 py-3 text-white focus:outline-none focus:border-accent-red transition-colors placeholder:text-white/30 text-sm;
+}
